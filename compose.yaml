@@ -5,6 +5,8 @@ services:
     build:
       dockerfile: Dockerfile
       context: .
-    command: sleep infinity
+    ports:
+      - "8080:80"
     volumes:
      - .:/var/www/html:cache
+     - .devcontainer/php/etc/apache2/sites-enabled:/etc/apache2/sites-enabled
