@@ -1,0 +1,25 @@
+{
+    "name": "PHP Devcontainer",
+    "dockerComposeFile": "../compose.yaml",
+    "service": "php",
+    "customizations": {
+        "vscode": {
+            "settings": {},
+            "extensions": [
+                // php
+                "devsense.phptools-vscode",
+
+                // markdown
+                "bierner.emojisense",
+                "davidanson.vscode-markdownlint",
+                "yzhang.markdown-all-in-one"
+            ]
+        }
+    },
+    "mounts": [
+        "source=${localWorkspaceFolder},target=/var/www/html,type=bind,consistency=cached"
+    ],
+    "remoteUser": "vscode",
+    "shutdownAction": "stopCompose",
+    "workspaceFolder": "/var/www/html"
+}
