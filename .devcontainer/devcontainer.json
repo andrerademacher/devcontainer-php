@@ -6,7 +6,13 @@
         "vscode": {
             "settings": {},
             "extensions": [
-                "devsense.phptools-vscode"
+                // php
+                "devsense.phptools-vscode",
+
+                // markdown
+                "bierner.emojisense",
+                "davidanson.vscode-markdownlint",
+                "yzhang.markdown-all-in-one"
             ]
         }
     },
