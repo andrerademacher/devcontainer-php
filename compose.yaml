@@ -1,0 +1,10 @@
+---
+name: devcontainer-php
+services:
+  php:
+    build:
+      dockerfile: Dockerfile
+      context: .
+    command: sleep infinity
+    volumes:
+     - .:/var/www/html:cache
