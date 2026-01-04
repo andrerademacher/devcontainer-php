@@ -32,7 +32,7 @@ RUN echo "creating user ${USERNAME} with uid=${USER_UID} and gid=${USER_GID}" &&
         --shell /bin/bash \
         --uid ${USER_UID} \
         ${USERNAME} && \
-    mkdir -p sudoers.p && \
+    mkdir -p /etc/sudoers.d && \
     echo ${USERNAME} ALL=\(root\) NOPASSWD:ALL > /etc/sudoers.d/${USERNAME} && \
     chmod 0440 /etc/sudoers.d/${USERNAME}
 
